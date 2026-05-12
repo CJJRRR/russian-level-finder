@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="对外俄语三级 TRKI-3 / C1 备考题库 — 六格专项、综合语法、模拟考试" />
+    <meta name="theme-color" content="#1e3a5f" />
+    <link rel="manifest" href="/manifest.json" />
+    <title>俄语 C1 备考题库</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+    <script>
+      // Register service worker if supported (safe no-op if unavailable)
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', function() {
+          navigator.serviceWorker.register('./sw.js').catch(function() {
+            // SW registration failed — app works fine without it
+          });
+        });
+      }
+    </script>
+  </body>
+</html>

@@ -1,0 +1,17 @@
+{
+  "name": "俄语 TRKI-3 / C1 备考题库",
+  "short_name": "C1题库",
+  "description": "对外俄语三级备考题库、语法格专项训练与模拟考试",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#1e3a5f",
+  "lang": "zh",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+export const paperSources = [
+  {
+    id: "pushkin-trki3-typical-test",
+    title: "ТРКИ-III / C1 · Типовой тест",
+    year: "sample",
+    module: "all",
+    sourceType: "official",
+    organization: "Государственный институт русского языка им. А.С. Пушкина",
+    url: "https://www.pushkin.institute/wp-content/uploads/2022/11/%D0%A2%D0%A0%D0%9A%D0%98-III.pdf",
+    pageUrl: "https://www.pushkin.institute/certificates/trki/",
+    permissionConfidence: "official-public-sample",
+    importPolicy: "metadata-and-user-confirmed-import",
+    note: "官方公开 типовой тест，可作为样题来源索引。导入全文前仍保留来源和用途说明。",
+  },
+  {
+    id: "pushkin-trki-overview",
+    title: "ТРКИ system overview and sample-test links",
+    year: "reference",
+    module: "all",
+    sourceType: "official",
+    organization: "Государственный институт русского языка им. А.С. Пушкина",
+    url: "https://www.pushkin.institute/certificates/trki/",
+    pageUrl: "https://www.pushkin.institute/certificates/trki/",
+    permissionConfidence: "official-reference",
+    importPolicy: "metadata-only",
+    note: "官方考试介绍页，确认 C1/ТРКИ-III 有五个 субтесты：阅读、写作、词汇语法、听力、口语。",
+  },
+];
